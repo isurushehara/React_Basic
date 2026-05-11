@@ -1,6 +1,6 @@
 export type Book = {
     id: number;
-    titile: string;
+    title: string;
     author: string;
     isRead: boolean;
 };
